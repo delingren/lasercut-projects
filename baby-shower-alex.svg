@@ -33,10 +33,7 @@
      inkscape:window-maximized="0"
      inkscape:current-layer="layer1"
      showgrid="false" /><defs
-     id="defs1"><style
-       type="text/css"
-       id="style1">
-  </style></defs><g
+     id="defs1" /><g
      inkscape:label="Layer 1"
      inkscape:groupmode="layer"
      id="layer1"
@@ -51,7 +48,15 @@
          d="M 18.95,11.5 H 0"
          id="path3" /></g><g
        id="g6"
-       style="fill:none;stroke-width:0.26458333;stroke-dasharray:none;vector-effect:non-scaling-stroke;-inkscape-stroke:hairline"><text
+       style="fill:none;stroke-width:0.26458333;stroke-dasharray:none;vector-effect:non-scaling-stroke;-inkscape-stroke:hairline"><rect
+         style="vector-effect:non-scaling-stroke;fill:none;stroke:#000000;stroke-width:0.264583;stroke-dasharray:none;-inkscape-stroke:hairline"
+         id="rect1-7"
+         width="178"
+         height="127"
+         x="18.949997"
+         y="146.05"
+         inkscape:label="perimeter"
+         ry="5" /><text
          xml:space="preserve"
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:8.46667px;font-family:'Cinzel Decorative';-inkscape-font-specification:'Cinzel Decorative, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;letter-spacing:0.79375px;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#00ff00;stroke:#00ff00;stroke-width:0.26458333;stroke-dasharray:none;vector-effect:non-scaling-stroke;-inkscape-stroke:hairline"
          x="108.64744"
@@ -68,15 +73,7 @@
            sodipodi:role="line"
            id="tspan13"
            x="109.04431"
-           y="198.3632">WELCOME, ALEX!</tspan></text></g><rect
-       style="vector-effect:non-scaling-stroke;fill:none;stroke:#000000;stroke-width:0.264583;stroke-dasharray:none;-inkscape-stroke:hairline"
-       id="rect1-7"
-       width="178"
-       height="127"
-       x="18.949997"
-       y="146.05"
-       inkscape:label="perimeter"
-       ry="5" /><g
+           y="198.3632">WELCOME, ALEX!</tspan></text></g><g
        id="g2"
        transform="translate(8.9499969,-3.65)"
        style="vector-effect:non-scaling-stroke;fill:none;stroke:#ff0000;stroke-width:0.264583;stroke-dasharray:none;-inkscape-stroke:hairline"><rect
