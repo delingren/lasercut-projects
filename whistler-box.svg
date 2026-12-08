@@ -7,8 +7,8 @@
    viewBox="0 0 300 300"
    version="1.1"
    id="svg1"
-   inkscape:version="1.4.2 (ebf0e940, 2025-05-08)"
-   sodipodi:docname="test-cut.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   sodipodi:docname="whistler-box.svg"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
@@ -26,13 +26,13 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="mm"
-     inkscape:zoom="0.4549968"
-     inkscape:cx="427.47553"
-     inkscape:cy="457.14607"
+     inkscape:zoom="0.64345539"
+     inkscape:cx="345.01226"
+     inkscape:cy="815.13032"
      inkscape:window-width="1512"
      inkscape:window-height="920"
      inkscape:window-x="0"
-     inkscape:window-y="34"
+     inkscape:window-y="33"
      inkscape:window-maximized="0"
      inkscape:current-layer="layer1"
      showguides="true">
@@ -83,7 +83,8 @@
        sodipodi:nodetypes="ccccccccccccccccccccccccccccccccccccccccccccccccccccc" />
     <g
        id="g72"
-       transform="translate(0,-2.9997787)">
+       transform="translate(0,-2.9997787)"
+       style="fill:none">
       <path
          id="rect56"
          style="vector-effect:non-scaling-stroke;fill:none;stroke:#ff0000;stroke-width:0.264583;-inkscape-stroke:hairline"
@@ -91,7 +92,7 @@
          sodipodi:nodetypes="ccccccccccccccccccccccccccccccccccccccc" />
       <path
          d="m 149.91511,144.74998 c -1.34928,-7.32662 -24.48763,-11.18268 -49.74627,-8.29039 -18.894804,2.12128 -25.257653,5.59183 -25.257653,5.59183 -0.192754,0.19276 -0.192754,0.19276 -0.192754,0.38551 0,0.19276 0.192754,0.19276 0.578262,0.19276 l 2.506786,-0.57827 c 4.434323,-0.96475 8.868646,-1.92852 18.317531,-2.69954 25.258638,-2.12128 37.019578,1.92853 37.791578,6.94112 0.57728,4.43432 -8.29236,10.79717 -29.30844,14.65521 -7.133863,1.15652 -8.483138,-1.35027 -9.832414,-4.04981 -0.96377,-2.12128 -1.928525,-4.0498 -5.400068,-4.62806 -8.290386,-0.96377 -18.316543,2.50678 -25.64316,5.20632 -2.506786,0.77102 -4.628065,1.54302 -6.362848,1.92853 -1.734783,0.3855 -2.892294,0.3855 -3.277801,0 -0.578261,-0.77102 0.192754,-2.12128 0.771015,-3.66331 0.771014,-2.31403 1.734783,-4.62807 0.771014,-6.36285 -0.771014,-1.15652 -2.314032,-1.92754 -5.013572,-2.12128 -9.255146,-0.57826 -32.006996,9.64065 -32.585256,10.41167 v 0.19275 c 0.38551,0.38551 3.85606,0.38551 4.62708,0.19275 4.62806,-1.54301 12.91845,-4.24256 16.389,-4.43432 0.96476,0 1.73577,0.19276 2.12128,0.57826 0.57826,0.77102 0.3865,1.92853 0.19275,3.08505 -0.19275,1.54203 -0.57826,3.2778 0.57826,4.43432 0.96476,1.15652 2.8923,1.54302 5.977346,1.54302 5.591833,-0.19275 11.569175,-1.92853 16.967266,-3.47154 4.820819,-1.34928 9.255142,-2.69855 12.725697,-2.69855 2.121279,0 3.277801,0.96475 4.628065,2.31403 3.470556,3.27681 8.675894,8.29137 34.320036,2.31403 22.5591,-5.40007 34.32103,-11.37741 33.35727,-16.96924 z"
-         style="fill:none;stroke:#000080;stroke-width:0.988479"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458333;vector-effect:non-scaling-stroke;-inkscape-stroke:hairline;stroke-dasharray:none"
          id="path1" />
     </g>
     <path
@@ -101,7 +102,8 @@
        sodipodi:nodetypes="cccccccccccccccccccccccccccccsssssssss" />
     <g
        id="g76"
-       transform="translate(0,95.00021)">
+       transform="translate(0,95.00021)"
+       style="fill:none">
       <path
          id="path75"
          style="vector-effect:non-scaling-stroke;fill:none;stroke:#ff0000;stroke-width:0.264583;-inkscape-stroke:hairline"
@@ -109,9 +111,21 @@
          sodipodi:nodetypes="ccccccccccccccccccccccccccccccccccccccc" />
       <path
          d="m 149.91511,144.74998 c -1.34928,-7.32662 -24.48763,-11.18268 -49.74627,-8.29039 -18.894804,2.12128 -25.257653,5.59183 -25.257653,5.59183 -0.192754,0.19276 -0.192754,0.19276 -0.192754,0.38551 0,0.19276 0.192754,0.19276 0.578262,0.19276 l 2.506786,-0.57827 c 4.434323,-0.96475 8.868646,-1.92852 18.317531,-2.69954 25.258638,-2.12128 37.019578,1.92853 37.791578,6.94112 0.57728,4.43432 -8.29236,10.79717 -29.30844,14.65521 -7.133863,1.15652 -8.483138,-1.35027 -9.832414,-4.04981 -0.96377,-2.12128 -1.928525,-4.0498 -5.400068,-4.62806 -8.290386,-0.96377 -18.316543,2.50678 -25.64316,5.20632 -2.506786,0.77102 -4.628065,1.54302 -6.362848,1.92853 -1.734783,0.3855 -2.892294,0.3855 -3.277801,0 -0.578261,-0.77102 0.192754,-2.12128 0.771015,-3.66331 0.771014,-2.31403 1.734783,-4.62807 0.771014,-6.36285 -0.771014,-1.15652 -2.314032,-1.92754 -5.013572,-2.12128 -9.255146,-0.57826 -32.006996,9.64065 -32.585256,10.41167 v 0.19275 c 0.38551,0.38551 3.85606,0.38551 4.62708,0.19275 4.62806,-1.54301 12.91845,-4.24256 16.389,-4.43432 0.96476,0 1.73577,0.19276 2.12128,0.57826 0.57826,0.77102 0.3865,1.92853 0.19275,3.08505 -0.19275,1.54203 -0.57826,3.2778 0.57826,4.43432 0.96476,1.15652 2.8923,1.54302 5.977346,1.54302 5.591833,-0.19275 11.569175,-1.92853 16.967266,-3.47154 4.820819,-1.34928 9.255142,-2.69855 12.725697,-2.69855 2.121279,0 3.277801,0.96475 4.628065,2.31403 3.470556,3.27681 8.675894,8.29137 34.320036,2.31403 22.5591,-5.40007 34.32103,-11.37741 33.35727,-16.96924 z"
-         style="fill:none;stroke:#000080;stroke-width:0.988479"
+         style="fill:none;stroke:#0000ff;stroke-width:0.26458333;vector-effect:non-scaling-stroke;-inkscape-stroke:hairline;stroke-dasharray:none"
          id="path76" />
     </g>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:8.46667px;line-height:1;font-family:'Cinzel Decorative';-inkscape-font-specification:'Cinzel Decorative, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;letter-spacing:0px;writing-mode:lr-tb;direction:ltr;vector-effect:non-scaling-stroke;fill:none;stroke:#0000ff;stroke-width:0.264583;-inkscape-stroke:hairline"
+       x="130.82951"
+       y="-215.23898"
+       id="text1"
+       transform="rotate(90)"><tspan
+         sodipodi:role="line"
+         id="tspan1"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:8.46667px;font-family:'Cinzel Decorative';-inkscape-font-specification:'Cinzel Decorative, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:none;stroke-width:0.264583"
+         x="130.82951"
+         y="-215.23898">Sue Qu</tspan></text>
   </g>
   <metadata
      id="metadata7">
